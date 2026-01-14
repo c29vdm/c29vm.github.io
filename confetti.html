@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style type="text/css">
+		.littles{
+			width: 10px;
+			height: 3px;
+			display: inline-block;
+			border: 1px solid black;
+
+
+		}
+
+	</style>
+</head>
+<body>
+
+
+<script type="text/javascript">
+	
+
+	function makeConfetti (){
+		let confetti = document.createElement("div")
+		confetti.classList.add("littles")
+		document.body.appendChild(confetti)
+
+		let r = Math.round(Math.random()*300)
+		let g = Math.round(Math.random()*300)
+		let b = Math.round(Math.random()*300)
+
+		confetti.style.backgroundColor ="rgb("+ r +","+ g +","+ b+ ")"
+
+		confetti.style
+
+
+	}
+
+	setInterval(makeConfetti, 100)
+
+</script>
+
+
+</body>
+</html>

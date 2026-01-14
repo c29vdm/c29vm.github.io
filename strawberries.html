@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style type="text/css">
+		#cake{
+			width: 600px;
+			height: 600px;
+			background-image: url(https://i.pinimg.com/1200x/d7/31/c2/d731c2223e0b24fa99ebbb59faf98449.jpg);
+			background-repeat: no-repeat;
+			background-size: contain;
+			background-position: center;
+			}
+		
+		.stack-top{
+				z-index: 10;
+				       margin: 100px;
+				   }
+
+		#topping{
+			/*background-color:red;*/
+			width: 550px;
+			height: 550px;
+			background-repeat: no-repeat;
+			background-size: contain;
+			position: relative;
+			top:0px;
+			background-position: center;
+			background-image: url();
+
+			 }
+	</style>
+</head>
+<body>
+<center>
+<div id="cake">
+	<div id="topping" class="stack-top"></div>
+
+</div>
+</center>
+<script type="text/javascript">
+
+	let cake = document.getElementById('cake')
+	let click=0
+
+
+	let topping = document.getElementById('topping')
+			// console.log(topping.style.left)
+
+	document.addEventListener("click", function(){
+		click=click+1
+		console.log(click)
+		if (click==1)
+		{
+			topping.style.backgroundImage="url(icing2.png)"
+		}
+		if (click==2)
+		{
+			topping.style.backgroundImage="url(icing1.png)"
+		}
+	})
+
+</script>
+
+
+</body>
+</html>

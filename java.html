@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style type="text/css">
+		#child{
+			width: 500px;
+			height: 500px;
+			background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVTHU7d9_6tq0IG9JrGWZCdi7cfAwOVQrEKg&s);
+			background-size: contain;
+			background-repeat: no-repeat;
+		}
+	</style>
+</head>
+<body>
+<div id="child"></div>
+<script type="text/javascript">
+	child.addEventListener("click", function(event){
+child.style.backgroundImage="url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3eyNBZ8P8mRwzKz01tup-q83AL8-K3IwFwA&s)"
+console.log(event)
+})
+</script>
+</body>
+</html>

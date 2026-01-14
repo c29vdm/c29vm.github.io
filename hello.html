@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style type="text/css">
+		body{
+			background-color: white;
+		}
+		#azerbaijan{
+			height: 300px;
+			width: 500px;
+			background-size:contain;
+			background-repeat: no-repeat;
+		
+			background-image: url(https://upload.wikimedia.org/wikipedia/commons/d/dd/Flag_of_Azerbaijan.svg);
+	</style>
+</head>
+<body>
+
+<center>
+	<div>
+		what are you?
+	</div>
+	<div id="azerbaijan"></div>
+</center>
+
+<script type="text/javascript">
+	
+	let things = ["a maniacal degenerate", "an egotistical maniac", "a dastardly bastard", "an immense back", "the worst spawn of the earth", "the person who killed whimsy", "the egg man", "the whimsy assassin", "one who assumes", "a greek senior"]
+
+document.addEventListener("click",
+	function(){
+		let x = Math.round(Math.random()*10)
+		console.log(x)
+		alert(things[x])
+
+	})
+document.addEventListener("keypress",
+	function(){
+		let r = Math.round(Math.random()*255)
+		let g = Math.round(Math.random()*255)
+		let b = Math.round(Math.random()*255)
+		document.body.style.backgroundColor = "rgb("+r+","+g+","+b+")"
+	}
+
+
+
+	)
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style type="text/css">
+		#kewl{
+			width: 400px;
+			height: 400px;
+			background-image: url(https://i.pinimg.com/originals/1b/8a/4c/1b8a4cbfb29ea062ea07655ee9523a37.gif);
+			background-repeat: no-repeat;
+			background-size: contain;
+			position: absolute;
+		}
+		.stack-top{
+			z-index: 9;
+			       margin: 40px;
+		}
+		#john{
+			width: 500px;
+			height: 500px;
+			background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5jbMZd5RXccT-oMk6mjyzy_5zPnV7xCnLwQ&s);
+			background-repeat: no-repeat;
+			background-size: contain;
+			position: absolute;
+		}
+	</style>
+</head>
+<body>
+	<div id="kewl" class="stack-top"></div>
+	<div id="john"></div>
+	<script type="text/javascript">
+		let kewl = document.getElementById('kewl')
+		kewl.style.left="20px"
+		document.addEventListener("keypress", function(){
+			console.log(kewl.style.left)
+			kewl.style.left = parseInt(kewl.style.left) + 20+"px"
+
+		})
+
+		let john = document.getElementById('john')
+		john.style.left="0px"
+		document.addEventListener("keypress", function(){
+			console.log(john.style.left)
+			john.style.left = parseInt(john.style.left) + 20+"px"
+
+		})
+
+	</script>
+</body>
+</html>

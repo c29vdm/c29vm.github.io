@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style type="text/css">
+		
+	body{
+		background-color: black
+		}		
+
+		#candle{
+			background-image: url(https://i.pinimg.com/736x/54/a3/e9/54a3e948ddb13c4f999682b26e3435d1.jpg);
+			height: 600px;
+			width: 600px;
+			background-repeat: no-repeat;
+			background-size: contain;
+			position: relative;
+			top:0px;
+			background-position: center;
+			background-color: black;
+
+		}
+		
+		#cover1{
+			background-color: black;
+			width: 10px;
+			height: 10px;
+			z-index: 10;
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 55%;
+			height: 8.7%;
+			opacity: 0%;
+
+
+		}
+
+		#cover2{
+			background-color: black;
+			width: 10px;
+			height: 10px;
+			z-index: 10;
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 49%;
+			height: 15.2%;
+			opacity: 0%;
+		}
+	
+	</style>
+
+</head>
+<body>
+<center>
+	<div id="candle"></div>
+
+<center>
+<div id="cover1"></div>
+<div id="cover2"></div>
+
+<script type="text/javascript">
+	let clickcounter=0
+	let cover1 = document.getElementById('cover1')
+	let cover2 = document.getElementById('cover2')
+	document.addEventListener("click", function(){
+
+			clickcounter=clickcounter+1
+			console.log(clickcounter)
+
+			if(clickcounter==1){
+				cover1.style.opacity = "1"
+
+			if(clickcounter==2){
+				cover2.style.opacity = "1"
+			}
+
+			}
+
+	})
+
+</script>
+
+</body>
+</html>

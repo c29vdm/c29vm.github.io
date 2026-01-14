@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style type="text/css">
+		#cake{
+			width: 700px;
+			height: 870px;
+			
+			background-image: url(https://images.albertsons-media.com/is/image/ABS/971053775-C1N1?$ng-ecom-pdp-desktop$&defaultImage=Not_Available);
+			background-repeat: no-repeat;
+			background-size: contain;
+			/*animation-name: shake; */
+			animation-duration: 0.25s;
+			animation-iteration-count: infinite;
+			background-size: contain;
+			background-repeat: no-repeat;
+
+		}
+
+		@keyframes shake{
+			0%{
+				transform: rotate(-13deg);
+			}
+			50%{
+				transform: rotate(13deg);
+
+			}
+			100%{
+				transform: rotate(-13deg);
+			}
+		}
+
+	</style>
+</head>
+<body>
+
+<div id="cake"></div>
+<script type="text/javascript">
+	cake.addEventListener("click",
+	function(){
+cake.style.animationName="shake"
+	})
+
+</script>
+
+
+</body>
+</html>
