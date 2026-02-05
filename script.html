@@ -3,8 +3,8 @@
 <head>
 	<style type="text/css">
 		#kewl{
-			width: 220px;
-			height: 220px;
+			width: 100px;
+			height: 100px;
 			background-image: url(https://i.pinimg.com/originals/1b/8a/4c/1b8a4cbfb29ea062ea07655ee9523a37.gif);
 			background-repeat: no-repeat;
 			background-size: contain;
@@ -15,18 +15,41 @@
 			       margin: 20px;
 		}
 		#john{
-			width: 300px;
-			height: 300px;
-			background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5jbMZd5RXccT-oMk6mjyzy_5zPnV7xCnLwQ&s);
+			width: 400px;
+			height: 400px;
+			background-image: url(https://t4.ftcdn.net/jpg/00/17/39/19/360_F_17391997_mdVbyCawe8xsMFPew8zidsCzHvf9nJ5P.jpg);
 			background-repeat: no-repeat;
 			background-size: contain;
 			position: absolute;
 		}
+		#paul{
+			width: 80px;
+			height: 80px;
+			background-image: url(https://i.pinimg.com/originals/b2/4a/45/b24a4522daba3ea644f6d2098e3dd53a.gif);
+			background-repeat: no-repeat;
+			background-size: contain;
+			position: absolute;
+			margin: 20px;
+			margin-left: 163px;
+		}
+		#george{
+			width: 100px;
+			height: 100px;
+			background-image: url(https://i.pinimg.com/originals/9c/89/a4/9c89a42219fdf509ce647eb23cbe683c.gif);
+			background-repeat: no-repeat;
+			background-size: contain;
+			position: absolute;
+			margin: 20px;
+			margin-left: 265px;
+		}
 	</style>
 </head>
 <body>
+	beatles bus!
 	<div id="kewl" class="stack-top"></div>
 	<div id="john"></div>
+	<div id="paul"></div>
+	<div id="george"></div>
 	<script type="text/javascript">
 		let kewl = document.getElementById('kewl')
 		kewl.style.left="20px"
@@ -41,6 +64,20 @@
 		document.addEventListener("keypress", function(){
 			console.log(john.style.left)
 			john.style.left = parseInt(john.style.left) + 20+"px"
+
+		})
+		let paul = document.getElementById('paul')
+		paul.style.left="0px"
+		document.addEventListener("keypress", function(){
+			console.log(paul.style.left)
+			paul.style.left = parseInt(paul.style.left) + 20+"px"
+
+		})
+		let george = document.getElementById('george')
+		george.style.left="0px"
+		document.addEventListener("keypress", function(){
+			console.log(george.style.left)
+			george.style.left = parseInt(george.style.left) + 20+"px"
 
 		})
 

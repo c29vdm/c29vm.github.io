@@ -7,7 +7,21 @@
 			height: 3px;
 			display: inline-block;
 			border: 1px solid black;
+			animation-name: swing;
+			animation-duration: 3s;
+			animation-iteration-count: infinite;
+			animation-direction: alternate;
+			animation-timing-function: ease-in-out;
 
+
+		}
+		@keyframes swing {
+			from {
+				transform: rotate(-20deg);
+			}
+			to {
+				transform: rotate(20deg);
+			}
 
 		}
 
@@ -33,9 +47,22 @@
 		confetti.style
 
 
-	}
+		function fall(){
+			let fallFactor = 10
+			confetti.style.top = parseInt(confetti.style.top) + 20 + "px"
+			console.log(confetti.style.top)
+			if (parseInt(confetti.style.top) > 1000){
+				confetti.style.top = Math.random()*200+"px"
+			}
+		}
+		setInterval(fall,50)
 
-	setInterval(makeConfetti, 100)
+
+	}
+	
+	// setInterval(makeConfetti, 100)
+	for(let i = 0; i < 100; i++)
+		makeConfetti()
 
 </script>
 

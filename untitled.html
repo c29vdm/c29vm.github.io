@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style type="text/css">
+		#add{
+			background-color: rgb(5,70,25);
+			height: 50px;
+			width: 100px;
+			font-family: calibri;
+			border-color: rgb(104, 11, 66);
+
+		}
+		#train{
+			display:flex;
+			gap:12px;
+		}
+		.cart{
+			border: 1px solid black;
+			min-width:100px;
+			height:80px;
+			text-align:center;
+			position:relative;
+			background-color:rgb(11.25,157.5,56.25);
+		}
+		.cart:before{
+			content:"";
+			width: 30px;
+			height:30px;
+			border:1px solid black;
+			display:block;
+			border-radius:50%;
+			position:absolute;
+			bottom:-10px;
+			background-color:white;
+			left:70px;
+			background-color: rgb(104, 11, 66);
+			
+
+		}
+		.cart:after{
+			content:"";
+			width: 30px;
+			height:30px;
+			border:1px solid black;
+			display:block;
+			border-radius:50%;
+			position:absolute;
+			bottom: -10px;
+			background-color:white;
+			left:-2px;
+			background-color: rgb(104, 11, 66);
+		}
+
+	</style>
+</head>
+<body>
+
+<button id="add">add smth</button>
+<button id="remove">delete smth</button>
+<input type="text" id="person">
+
+<br><br>
+<div id="train">
+
+
+<div class="cart">keats</div>
+<div class="cart">yeats</div>
+<div class="cart">wilde</div>
+
+</div>
+
+<script type="text/javascript">
+
+	
+	let people = ["wilde", "mr shankly", "mother", "vicar"]
+	people.push("yeats")
+	people.push("keats")
+	//let lastPerson = people.pop()
+	console.log(people)
+	//console.log(lastPerson)
+
+
+	let addPersonButton = document.getElementById("add")
+	let removeLastPersonButton = document.getElementById("remove")
+
+	addPersonButton.addEventListener("click", function(){
+		let personInput = document.getElementById("person")
+		people.push(personInput.value)
+		console.log(people)
+
+
+		
+
+	})
+
+	removeLastPersonButton.addEventListener("click", function() {
+		people.pop()
+		console.log(people)
+	})
+</script>
+
+</body>
+</html>
